@@ -1,0 +1,284 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#000;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/*halaman home*/
+.hero{
+    background:url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d") center/cover no-repeat;
+    height:600px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    position:relative;
+    padding:20px;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+.hero h2,
+.hero p{
+    position:relative;
+    z-index:2;
+    max-width:800px;
+}
+
+.hero h2{
+    font-size:48px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:40px;
+    background:white;
+}
+
+.stats div{
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    padding:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:250px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact{
+    padding:40px;
+    text-align:center;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    width:300px;
+    margin:auto;
+    gap:10px;
+}
+
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+    padding:40px;
+}
+
+.gallery img{
+    width:300px;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+/* tombol scroll ke atas */
+#topBtn{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    display:none;
+    background:#c40000;
+    color:white;
+    border:none;
+    padding:12px 16px;
+    font-size:18px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+#topBtn:hover{
+    background:#900000;
+}
+
+/* hover menu */
+nav a:hover{
+    color:#FFD700;
+}
+
+/* navbar merah */
+.navbar-red{
+background:#c40000;
+}
+
+/* warna link */
+.navbar-red .nav-link{
+color:white;
+}
+
+.navbar-red .nav-link:hover{
+color:#FFD700;
+}
+
+.navbar-brand{
+font-weight:bold;
+font-size:20px;
+}
+
+/* animasi hover navbar */
+.nav-link{
+position:relative;
+transition:0.3s;
+}
+
+.nav-link::after{
+content:"";
+position:absolute;
+width:0;
+height:3px;
+background:#FFD700;
+left:50%;
+bottom:-5px;
+transition:0.3s;
+transform:translateX(-50%);
+}
+
+.nav-link:hover::after{
+width:100%;
+}
+
+.nav-link:hover{
+color:#FFD700;
+}
+
+
+/* intro section */
+.intro{
+    padding:40px;
+    text-align:center;
+    background:white;
+}
+
+/* responsive sederhana */
+@media(max-width:768px){
+
+.stats{
+    flex-direction:column;
+    align-items:center;
+}
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.gallery img{
+    width:90%;
+}
+
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:250px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+/* animasi hover */
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    padding:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+    animation:fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* animasi muncul saat halaman dibuka */
+.fade-in{
+    animation:fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+html, body{
+height:100%;
+}
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+display:flex;
+flex-direction:column;
+}
+
+section{
+flex:1;
+}
